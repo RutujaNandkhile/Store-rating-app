@@ -1,0 +1,104 @@
+/* Full background */
+.signup-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Card */
+.signup-card {
+  width: 340px;
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Logo */
+.logo {
+  font-family: 'Billabong', cursive;
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.signup-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 7px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: 0.3s;
+}
+
+.signup-card input:focus {
+  border-color: #fd1d1d;
+  box-shadow: 0 0 5px rgba(253, 29, 29, 0.3);
+}
+
+/* Button */
+.signup-card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  background: linear-gradient(90deg, #fd1d1d, #833ab4);
+  color: #fff;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.signup-card button:hover {
+  opacity: 0.9;
+}
+
+/* Divider */
+.divider {
+  margin: 15px 0;
+  font-size: 13px;
+  color: #aaa;
+  position: relative;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  height: 1px;
+  width: 40%;
+  background: #ddd;
+  position: absolute;
+  top: 50%;
+}
+
+.divider::before {
+  left: 0;
+}
+
+.divider::after {
+  right: 0;
+}
+
+/* Login link */
+.login-link {
+  font-size: 14px;
+}
+
+.login-link span {
+  color: #fd1d1d;
+  cursor: pointer;
+  font-weight: bold;
+}
